@@ -1,4 +1,4 @@
-package com.fern.loanplanner;
+package com.beerupii.prototype;
 
 import com.getcapacitor.BridgeActivity;
 

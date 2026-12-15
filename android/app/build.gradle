@@ -1,10 +1,10 @@
 apply plugin: 'com.android.application'
 
 android {
-    namespace "com.fern.loanplanner"
+    namespace "com.beerupii.prototype"
     compileSdk rootProject.ext.compileSdkVersion
     defaultConfig {
-        applicationId "com.fern.loanplanner"
+        applicationId "com.beerupii.prototype"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1
